@@ -1,16 +1,15 @@
 # Orbital Blaster
 
-Zepp OS arcade prototype for Amazfit Balance 2 (480x480, round AMOLED).
+Игра для Zepp OS. Версия 1.0.0, сборка 2026-12-16T11:44:49.778Z.
 
-## Build
+## Установка на часы
 
-Open this directory in the Zepp OS Simulator/Zepp Developer Tools, select an Amazfit Balance 2 480x480 target, and run the Mini Program.
+1. В Zepp App включите режим разработчика: Профиль → Настройки → О программе, 7 раз нажмите на логотип Zepp.
+2. Профиль → ваши часы → Режим разработчика → «Scan».
+3. Наведите камеру на QR:
 
-## Prototype controls
+![QR](install-qr.svg)
 
-- Rotate the digital crown to move the lower platform.
-- The cannon fires automatically.
-- Tap the left side of the screen to restart from MENU or GAME_OVER.
-- Tap the right side while playing to pause.
+Прямая ссылка на пакет: https://raw.githubusercontent.com/s7018025085/Amazfit_game/main/Orbital Blaster/OrbitalBlaster.zpk
 
-The crown uses `onDigitalCrown` from `@zos/interaction` and falls back to touch when unsupported.
+> Собрано в Orbital Studio.
